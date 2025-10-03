@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="sneakz.JPG" type="image/x-icon"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho</title>
+    <header>
+        <nav>
+            <h1>Carrinho de Compras</h1>
+            <a href="index.html"><button>voltar</button></a>
+        </nav>
+    </header>
+</head>
+<body>
+    <header>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #000000;
+                margin: 0;
+                padding: 20px;
+            }
+            header {
+                background-color: #808;
+                color: #000000;
+                padding: 10px ;
+                border-radius: 10px;
+                margin-top: 10px;
+            }
+            nav {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0 20px;
+            }
+            nav h1 {
+                margin: 0;
+            }
+           
+            .carrinho {
+                max-width: 600px;
+                margin-top: 20px auto 0 auto;;
+                padding: 10px;
+            }
+            .item {
+                display: flex;
+                justify-content: space-between;
+                background-color: #aeaeae;
+                padding: 10px;
+                margin-bottom: 10px;
+            }
+            .item img {
+                width: 100px;
+            }
+            .rodape {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding:  1px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    font-size: 10px;
+   }
+
+            </style>
+  <main>
+        <section class="carrinho">
+            <h2>Itens no Carrinho</h2>
+            <div class="item">
+                <img src="https://imgnike-a.akamaihd.net/1024x1024/028980ILA1.jpg" alt="Nike Dn">
+                <h3>Air max dn</h3>
+                <p>R$ 1999,90</p>
+                <button>Remover</button>
+            </div>
+            <div class="item">
+                <img src="https://imgnike-a.akamaihd.net/1024x1024/013926INA11.jpg" alt="Air max 95">
+                <h3>Air max 95</h3>
+                <p>R$ 1549,90</p>
+                <button>Remover</button>
+            </div>
+            <div class="item">
+                <img src="https://imgnike-a.akamaihd.net/250x250/02946651.jpg" alt="Dunk Low Se D BG">
+                <h3>Dunk Low Se D BG</h3>
+                <p>R$ 1549,90</p>
+                <button>Remover</button>
+            </div>
+        </section>
+        <section class="total">
+            <h2>Total: R$ 5099,70</h2>
+            <a href="compra.html"><button>Finalizar Compra</button></a>
+        </section>
+    </main>
+     <footer class="rodape">
+        <p>&copy; 2025 Loja SNEAKERS.Breno</p>
+    </footer>
+</body>
+</html>
